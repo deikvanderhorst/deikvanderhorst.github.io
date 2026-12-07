@@ -63,3 +63,14 @@ article > a, .contact-links a { font:14px/1.6 system-ui,sans-serif; text-decorat
 .contact-links { line-height:1.55; }
 .home-profile h2 { margin-bottom:12px; }
 @media (max-width:620px) { .home-profile h2, h2 { font-size:27px; } }
+
+/* Version 22: navigation, footer and section divider. */
+.site-header nav { font-family: inherit; font-size: 17px; line-height: 1.5; }
+.site-header nav a { white-space: normal; }
+footer { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 20px; }
+.footer-email { margin-left: auto; }
+.seminar-section { border-bottom: 2px solid #c9ad90; }
+@media (max-width: 440px) {
+  .site-header { gap: 16px; }
+  .site-header nav { gap: 14px; font-size: 15px; text-align: right; }
+}
