@@ -1,0 +1,65 @@
+* { box-sizing: border-box; }
+:root { --paper:#f8f7f2; --ink:#252b28; --accent:#a35a16; --accent-dark:#7f4310; --line:#e4dbcf; --muted:#68635b; }
+body { margin:0; background:var(--paper); color:var(--ink); font:19px/1.7 'Palatino Linotype', Palatino, 'Book Antiqua', Georgia, serif; }
+a { color:var(--accent); text-underline-offset:4px; text-decoration-thickness:1px; }
+a:hover { color:var(--accent-dark); }
+.wrap { max-width:900px; margin:auto; padding:24px 36px; display:flex; flex-direction:column; min-height:100vh; }
+.site-header { display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid var(--line); padding:0 0 16px; }
+.brand { font-size:28px; line-height:1.2; text-decoration:none; letter-spacing:-.025em; white-space:nowrap; }
+nav { display:flex; gap:28px; font:15px/1.5 system-ui,sans-serif; }
+nav a { display:block; padding:5px 0; border-bottom:2px solid transparent; text-decoration:none; color:var(--muted); }
+nav a:hover, nav a[aria-current=page] { color:var(--accent); }
+nav a[aria-current=page] { border-bottom-color:var(--accent); font-weight:600; }
+main { flex:1; min-width:0; padding:38px 0 44px; }
+h1,h2,h3 { font-weight:normal; line-height:1.2; }
+h1 { font-size:clamp(30px,5vw,48px); margin:0 0 22px; letter-spacing:-.035em; }
+h2 { font-size:29px; color:var(--accent); margin:0 0 17px; }
+h3 { font-size:25px; margin:6px 0 8px; }
+p { margin:10px 0 18px; }
+.eyebrow,.meta,footer { font:13px/1.65 system-ui,sans-serif; color:var(--muted); }
+.eyebrow { letter-spacing:.075em; text-transform:uppercase; }
+.lead { font-size:22px; line-height:1.4; }
+section { padding:28px 0; border-bottom:1px solid var(--line); }
+main > section:last-child { border-bottom:0; }
+figure { margin:0; }
+.portrait { width:100%; max-width:220px; justify-self:end; }
+.portrait img { display:block; width:100%; height:auto; }
+article { padding:22px 0; border-top:1px solid var(--line); }
+article:first-of-type { border-top:0; padding-top:0; }
+article:last-of-type { padding-bottom:0; }
+article .meta { margin:0 0 10px; }
+article .description { margin:0 0 12px; max-width:76ch; }
+article > a,.research-link { font:14px/1.6 system-ui,sans-serif; }
+footer { border-top:1px solid var(--line); padding:18px 0; }
+.research-link { display:inline-block; text-decoration:none; }
+.research-link:hover { text-decoration:underline; }
+.link-separator { color:var(--muted); margin:0 7px; }
+.entries { padding-top:28px; }
+.home-profile { display:grid; grid-template-columns:minmax(0,1fr) 220px; gap:36px; align-items:start; padding:0 0 28px; }
+.home-profile h2 { font-size:26px; margin:0 0 10px; }
+.home-profile p { margin:0 0 14px; }
+.home-profile p:last-child { margin-bottom:0; }
+.publications h2 { margin-bottom:22px; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+.skip { position:absolute; left:16px; top:-100px; background:var(--paper); padding:10px; }
+.skip:focus { top:10px; }
+::selection { background:#ead5bf; color:var(--ink); }
+@media (max-width:620px) { .wrap { padding:20px 22px; } main { padding-top:28px; } body { font-size:18px; } .home-profile { grid-template-columns:minmax(0,1fr) 150px; gap:20px; } nav { gap:22px; } h3 { font-size:23px; } }
+@media (max-width:440px) { .home-profile { grid-template-columns:1fr; gap:22px; } .portrait { justify-self:start; max-width:190px; } h1 { font-size:clamp(25px,7.6vw,34px); } }
+
+/* Version 15: quieter academic bibliography and stronger section hierarchy. */
+body { font-size:18px; }
+.site-header { padding-top:8px; }
+h2, .home-profile h2 { font-size:29px; }
+.home-profile { border-bottom:2px solid #c9ad90; }
+.eyebrow { letter-spacing:.035em; }
+article h3 { margin:0 0 7px; }
+article h3 a { color:var(--ink); text-decoration:none; }
+article h3 a:hover, article h3 a:focus-visible { color:var(--accent); text-decoration:underline; }
+article .entry-label { text-transform:none; letter-spacing:0; margin:0 0 8px; }
+article .entry-authors { font-size:17px; font-style:italic; margin:0 0 3px; }
+article .description { max-width:none; margin-bottom:6px; }
+article > a, .contact-links a { font:14px/1.6 system-ui,sans-serif; text-decoration:underline; text-underline-offset:4px; }
+.contact-links { line-height:1.55; }
+.home-profile h2 { margin-bottom:12px; }
+@media (max-width:620px) { .home-profile h2, h2 { font-size:27px; } }
